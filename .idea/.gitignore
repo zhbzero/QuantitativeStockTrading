@@ -1,0 +1,25 @@
+# 默认忽略的文件
+/shelf/
+/workspace.xml
+# 已忽略包含查询文件的默认文件夹
+/queries/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+# 基于编辑器的 HTTP 客户端请求
+/httpRequests/
+# 忽略虚拟环境
+.venv/
+venv/
+
+# 忽略 Python 编译缓存
+__pycache__/
+*.pyc
+
+# ⚠️ 重要：如果你的 data 文件夹里的 csv 或 json 文件非常大（超过 100MB）
+# 建议也把它们加入忽略列表，或者只提交处理后的 txt 脚本
+# data/*.csv
+# data/*.json
+
+# 忽略 macOS 系统残留
+.DS_Store
